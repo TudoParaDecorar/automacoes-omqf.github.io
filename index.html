@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Soluções de automação para o acompanhamento das coletas do Mercado Livre.">
+  <title>AUTOMAÇÕES OMQF</title>
+  <link rel="stylesheet" href="estilos.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+  <header class="header"><div class="wrap header-inner">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>AUTOMAÇÕES <b>OMQF</b></span></a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="navigation" hidden>Menu</button>
+    <nav id="navigation" aria-label="Navegação principal"><a href="index.html" aria-current="page">Início</a><a href="tpd.html">TPD</a><a href="belo-moveis.html">Belo Móveis</a><a href="cotrim-moveis.html">Cotrim Móveis</a></nav>
+  </div></header>
+  <main id="conteudo"><section class="hero"><div class="wrap hero-grid">
+  <div class="hero-copy">
+    <p class="eyebrow">OPERAÇÕES DE MARKETPLACE</p>
+    <h1>AUTOMAÇÕES<br><span>OMQF</span></h1>
+    <p>Automatizamos a leitura e a organização dos avisos de coleta do Mercado Livre para três operações de varejo. A integração direta com a API do marketplace é a próxima etapa do projeto.</p>
+    <a class="button" href="#lojas">Conhecer as operações</a>
+  </div>
+  <aside class="demo" aria-label="Exemplo fictício do painel de coletas">
+    <div class="demo-head"><div><p class="eyebrow">EXEMPLO FICTÍCIO</p><h2>Painel de coletas</h2></div><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span></div>
+    <div class="demo-labels"><span>Operação</span><span>Status da consulta</span></div>
+    <div class="demo-row"><span class="tile">TP</span><strong>TPD</strong><span class="state">Localizado</span></div>
+    <div class="demo-row"><span class="tile">BM</span><strong>Belo Móveis</strong><span class="state pending">Pendente</span></div>
+    <div class="demo-row"><span class="tile">CM</span><strong>Cotrim Móveis</strong><span class="state">Localizado</span></div>
+    <p class="demo-note">Consulta por loja · Horário de Brasília</p>
+  </aside>
+</div></section>
+<section class="section wrap" id="lojas">
+  <div class="intro"><p class="eyebrow">OPERAÇÕES ATENDIDAS</p><h2>Três lojas, um fluxo de coleta</h2><p>Cada operação tem sua própria autorização e seu próprio histórico de acompanhamento.</p></div>
+  <div class="cards"><article class="card"><span class="tile">TPD</span><h3>Tudo Para Decorar</h3><p>Leitura de avisos de coleta no Outlook pela Microsoft Graph.</p><span class="state">Extração validada</span><a href="tpd.html">Ver operação <span class="sr-only">Tudo Para Decorar</span></a></article><article class="card"><span class="tile">BM</span><h3>Belo Móveis</h3><p>Consulta de avisos de coleta no Gmail com autorização por loja.</p><span class="state">Autorização validada</span><a href="belo-moveis.html">Ver operação <span class="sr-only">Belo Móveis</span></a></article><article class="card"><span class="tile">CM</span><h3>Cotrim Móveis</h3><p>Extração do código em avisos de coleta no Gmail, inclusive em HTML.</p><span class="state">Extração validada</span><a href="cotrim-moveis.html">Ver operação <span class="sr-only">Cotrim Móveis</span></a></article></div>
+</section>
+<section class="section pale" id="funcionalidades"><div class="wrap">
+  <div class="intro"><p class="eyebrow">FLUXO DE COLETA</p><h2>Do aviso ao registro da entrega</h2></div>
+  <ol class="steps">
+    <li><strong>Consultar avisos</strong><p>As caixas autorizadas são consultadas pela Gmail API ou pela Microsoft Graph, com filtro de remetente, assunto e dia de recebimento.</p></li>
+    <li><strong>Organizar por loja</strong><p>Os códigos são separados por operação e os casos sem aviso válido permanecem pendentes.</p></li>
+    <li><strong>Confirmar a entrega</strong><p>O fluxo de teste usa referências únicas e registra confirmações para evitar duplicidade ou reenvio quando o resultado é incerto.</p></li>
+  </ol>
+</div></section>
+<section class="section wrap split" id="seguranca">
+  <article><p class="eyebrow">SEGURANÇA E PRIVACIDADE</p><h2>Acesso restrito à operação</h2>
+    <ul class="checks"><li>Autorização OAuth separada por loja, com permissões de leitura para e-mail.</li><li>Credenciais mantidas fora dos arquivos públicos e dos registros de execução.</li><li>Registros operacionais com metadados de entrega, sem armazenar os códigos.</li><li>Este site é institucional e não solicita login nem coleta dados por formulários.</li></ul>
+  </article>
+  <article class="roadmap"><p class="eyebrow">EM DESENVOLVIMENTO</p><h2>Próximas integrações</h2>
+    <dl><div><dt>API do Mercado Livre</dt><dd>Aguardando liberação do aplicativo para iniciar a validação em ambiente autorizado.</dd></div><div><dt>Janelas e horários de corte</dt><dd>Consulta planejada com permissões de leitura e comparação com o painel de cada loja.</dd></div><div><dt>Envio e agendamento</dt><dd>O envio assistido foi testado com dados fictícios. A entrega automática por um canal oficial e a execução diária seguem em avaliação.</dd></div></dl>
+  </article>
+</section></main>
+  <footer><div class="wrap footer-inner">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>AUTOMAÇÕES <b>OMQF</b></span></a>
+    <a href="index.html#seguranca">Segurança e privacidade</a>
+  </div></footer>
+</body>
+</html>
